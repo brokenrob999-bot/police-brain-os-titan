@@ -1,0 +1,9 @@
+{
+  "name": "POLICE BRAIN OS TITAN",
+  "short_name": "BRAIN OS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07110d",
+  "theme_color": "#071510",
+  "description": "Personal study, memory and focus workspace"
+}

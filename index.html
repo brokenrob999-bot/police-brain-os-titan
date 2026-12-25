@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071510">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>POLICE BRAIN OS TITAN</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brandmark">PB</div><div><b>POLICE BRAIN OS</b><small>TITAN LEARNING SYSTEM</small></div></div>
+  <span class="status">PERSONAL MODE</span>
+</header>
+<main>
+<section class="hero">
+  <p class="eyebrow">YOUR PERSONAL LEARNING COMMAND CENTRE</p>
+  <h1>Train your <span>mind.</span><br>Own your exams.</h1>
+  <p class="muted">Learn from your own notes, practise recall, and prepare for every subject in one place.</p>
+  <div class="hero-stats"><div><strong id="streak">0</strong><small>DAY STREAK</small></div><div><strong id="minutes">0</strong><small>FOCUS MIN</small></div><div><strong id="sessions">0</strong><small>SESSIONS</small></div></div>
+</section>
+<nav class="tabs" aria-label="Main navigation">
+<button class="tab active" data-tab="study">Study Room</button><button class="tab" data-tab="academies">Academies</button><button class="tab" data-tab="memory">Memory Gym</button><button class="tab" data-tab="focus">Focus Lab</button>
+</nav>
+<section id="study" class="panel active">
+  <div class="section-head"><div><p class="eyebrow">01 / AI STUDY ROOM</p><h2>Study from your material</h2></div></div>
+  <div class="notice"><b>Private document workspace</b><p>Choose a file to keep it in this session and organise your study. AI answers are not connected yet; we'll add a secure AI service in the next build stage. Your notes are not uploaded anywhere by this starter app.</p></div>
+  <label class="upload" for="fileInput"><span class="uploadicon">＋</span><b>Choose study files</b><small>PDF, DOCX, PPTX, TXT or images · stored in this browser session only</small></label>
+  <input id="fileInput" type="file" multiple accept=".pdf,.doc,.docx,.ppt,.pptx,.txt,.jpg,.jpeg,.png" hidden>
+  <div id="fileList" class="file-list"><p class="empty">No study files selected yet.</p></div>
+  <div class="fieldrow"><label for="subject">Subject / course</label><select id="subject"><option>Kerala Police SI</option><option>BSc Nursing</option><option>General learning</option><option>Other</option></select></div>
+  <div class="fieldrow"><label for="topic">What are you studying?</label><input id="topic" placeholder="e.g. Percentage, Pharmacology, Community Health"></div>
+  <div class="fieldrow"><label for="goal">What do you need help with?</label><select id="goal"><option>Teach me from the beginning</option><option>Explain a difficult concept</option><option>Prepare an exam answer</option><option>Make practice questions</option><option>Revise what I already studied</option></select></div>
+  <button id="prepareBtn" class="primary">Prepare my study session</button>
+  <div id="studyPlan" class="study-plan hidden"></div>
+  <div class="chatbox">
+    <div class="chathead"><div><b>STUDY COACH</b><small>Guided learning workspace</small></div><span class="dot"></span></div>
+    <div id="chatMessages" class="messages"><div class="bubble coach">Hi. Choose a subject and topic above. I'll help you break the work into small steps. The live AI connection will be added after we set up a secure backend.</div></div>
+    <form id="chatForm"><input id="chatInput" placeholder="Ask a question or type what confused you…" autocomplete="off"><button aria-label="Send">➤</button></form>
+  </div>
+</section>
+<section id="academies" class="panel">
+  <p class="eyebrow">02 / EXAM ACADEMIES</p><h2>Choose your academy</h2>
+  <div class="academy-grid">
+    <button class="academy" data-pick="Kerala Police SI"><span>★</span><b>Kerala Police SI</b><small>GK · Maths · Reasoning · Kerala facts · Mock practice</small></button>
+    <button class="academy" data-pick="BSc Nursing"><span>✚</span><b>BSc Nursing</b><small>Pharmacology · Medical-surgical · Community · OSCE · Viva</small></button>
+    <button class="academy" data-pick="General learning"><span>◎</span><b>General learning</b><small>Any subject, course or personal learning goal</small></button>
+  </div>
+  <div class="notice"><b>How exam mode will work</b><p>Upload your own notes, select a topic, then practise short explanations, MCQs, structured answers and timed tests. We'll keep source-based answers separate from extra explanations.</p></div>
+</section>
+<section id="memory" class="panel">
+  <p class="eyebrow">03 / MEMORY GYM</p><h2>Recall beats rereading</h2>
+  <div class="memory-card"><small>QUICK RECALL CHALLENGE</small><h3 id="memoryQuestion">What is active recall?</h3><button id="revealMemory" class="secondary">Reveal answer</button><p id="memoryAnswer" class="hidden">Trying to retrieve information from memory without looking at the answer or notes.</p><button id="nextMemory" class="textbtn">Next challenge →</button></div>
+  <div class="notice"><b>Memory training routine</b><p>Study a small chunk, close your notes, retrieve the main points, check what you missed, then revisit it later. This trains learning habits; it does not measure IQ or diagnose memory problems.</p></div>
+</section>
+<section id="focus" class="panel">
+  <p class="eyebrow">04 / FOCUS LAB</p><h2>Start small. Build consistency.</h2>
+  <div class="timer-card"><small>FOCUS TIMER</small><div id="timer">05:00</div><div class="timer-controls"><button id="startTimer" class="primary">Start</button><button id="pauseTimer" class="secondary">Pause</button><button id="resetTimer" class="secondary">Reset</button></div><p id="timerStatus">One task. Five minutes. No multitasking.</p></div>
+  <div class="fieldrow"><label for="focusTask">Today's focus task</label><input id="focusTask" placeholder="e.g. Learn 5 drug classifications"></div>
+  <div class="notice"><b>Progression</b><p>Begin with 5 minutes if that feels manageable. Increase gradually when it becomes comfortable. Take a short break between sessions.</p></div>
+</section>
+</main>
+<footer>POLICE BRAIN OS TITAN <span>BUILD 01 · PERSONAL STUDY WORKSPACE</span></footer>
+<script src="app.js"></script>
+</body></html>
